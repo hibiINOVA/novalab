@@ -1,1 +1,1 @@
-https://survival-pig-lie-journal.trycloudflare.com
+https://api.trycloudflare.com
