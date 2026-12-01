@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://packard-refugees-thumbzilla-self.trycloudflare.com
